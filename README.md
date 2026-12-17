@@ -6,5 +6,5 @@
 - ✨ Taught computer literacy to 45 students in Dolpa — no internet, no excuses
 - 🌱 Learning databases (SQL) right now
 - 💬 Ask me about Python basics, web design, or getting started with code
-- 📫 amiramaharjan771@gmail.com
+- 🌐  https://areemah.github.io/areemah/
 - 📍 Lalitpur, Nepal
